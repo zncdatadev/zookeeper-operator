@@ -57,7 +57,3 @@ type ClusterRefSpec struct {
 	// +kubebuilder:validation:Optional
 	Namespace string `json:"namespace"`
 }
-
-func init() {
-	SchemeBuilder.Register(&ZookeeperZnode{}, &ZookeeperZnodeList{})
-}

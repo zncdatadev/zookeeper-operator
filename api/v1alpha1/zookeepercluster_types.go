@@ -355,7 +355,6 @@ type ConfigSpec struct {
 var cachedScheme *runtime.Scheme
 
 func init() {
-	SchemeBuilder.Register(&ZookeeperCluster{}, &ZookeeperClusterList{})
 	cachedScheme = runtime.NewScheme()
 	_ = SchemeBuilder.AddToScheme(cachedScheme)
 }
